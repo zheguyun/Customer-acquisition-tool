@@ -93,7 +93,7 @@ GRANT ALL PRIVILEGES ON app_prod.* TO 'app_user'@'127.0.0.1'; FLUSH PRIVILEGES;"
 sed -i 's/DEFINER=`[^`]*`@`[^`]*`//g' dump.sql
 
 # 导入
-mysql -uapp_user -p --default-character-set=utf8mb4 app_prod < dump.sql
+mysql -uapp_user -p --default-character-set=utf8mb4 app_prod < app_prod.sql
 
 # 校验
 mysql -uapp_user -p -e "SELECT COUNT(*) FROM information_schema.tables WHERE table_schema='app_prod';" app_prod
@@ -135,6 +135,7 @@ TYPE     = redis
 ## 6. 收尾
 
 ```bash
+composer install
 chown -R www:www /www/wwwroot/api
 chmod -R 755 /www/wwwroot/api
 chmod -R 775 /www/wwwroot/api/runtime
@@ -143,6 +144,11 @@ cd /www/wwwroot/api && php think clear
 ```
 
 ## 7. 地图配置
+
+登录后台后填写地图参数。
+
+账号：admin ，密码：123456
+
 ![地图配置](docs/images/地图配置.png)
 
 
