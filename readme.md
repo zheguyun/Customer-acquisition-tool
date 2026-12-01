@@ -1,3 +1,15 @@
+# 系统简介
+这款工具主要面向工厂业主打造，由居间人、投资方等光伏从业者部署在自有官网、宣传页面等渠道，作为轻量化引流入口。业主访问页面后，可自助完成光伏方案快速设计、屋面装机容量预估、收益概算、方案预览，直观看到自家厂房装光伏后的节电、降本效果。
+
+# 功能展示
+![展示1](docs/images/0.webp)
+![展示1](docs/images/1.webp)
+![展示1](docs/images/3.webp)
+
+
+
+
+
 # 部署说明
 
 环境：Nginx / PHP 7.4（php7.4-fpm）/ MySQL 8.0 / Redis 6 / ThinkPHP 6。
@@ -132,3 +144,7 @@ cd /www/wwwroot/api && php think clear
 
 ## 7. 地图配置
 ![地图配置](docs/images/地图配置.png)
+
+
+# 联系我们
+![客服](docs/images/kefu.png)
